@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <style>
+        body {
+            display: flex;
+            margin: 0;
+            flex-direction: column;
+        }
+        header {
+            background-color: rgb(3,3,53);
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        nav {
+            padding: 10px#444;
+            border: 1px solid grey;
+            background-color: azure
+        }
+        nav a {
+            text-decoration: none;
+            margin-right: 10px;
+        
+        }
+        main {
+            display: flex;
+        }
+        aside {
+            width: 200px;
+            background-color: rgb(161,189,240);
+            padding: 10%;
+        }
+        section {
+            padding: 20px;
+        }
+        footer {
+            background-color:rgb(2,2,39);
+            color: white;
+            text-align: center;
+            padding: 20%;
+        }
+        figure{
+            text-align:center;
+        }
+        </style>
+        <header>
+            <h1>MEDIA</h1>
+        </header>
+    </header>
+    <nav>
+        <a href="">Home</a>
+        <a href="">About</a>
+        <a href="">Contact</a>
+    </nav>
+    <main>
+         <aside>
+             <ul>
+                <li><a href="#image">Image</a></li>
+                <li><a href="#video">Video</a></li>
+                <li><a href="#audio">Audio</a></li>
+             </ul>
+         </aside>
+         <section>
+            <h2>Media</h2>
+            <article id="image">
+                <h3>Image</h3>
+                <p>Hello here is the paragraph for supporting image</p>
+                <figure> 
+                    <img src="media/picture/car11.jpg" />
+                    <figcaption>Image support paragraph</figcaption>
+                </figure>
+
+            </article>
+            <article id="video">
+                <h3>video</h3>
+                <p>Hello here is the paragraph to support video</p>
+                <figure>
+                    <video src="media/video/video1.mp4" controls></video>
+                    <figcaption>Video support paragraph</figcaption>
+                </figure>
+            </article>
+            <article id="audio"> 
+                <h3>Audio</h3>
+                <p>Hello here is the paragraph to support audio</p>
+                <figure>
+                    <audio src="media/audio/audio1.mp3" controls></audio>
+                    <figcaption>Audio support paragraph</figcaption>
+                </figure>
+            </article>
+         </section>
+    </main>
+    <footer>
+        <h2>Contact me</h2>
+    </footer>
+
+</body>
+</html>
